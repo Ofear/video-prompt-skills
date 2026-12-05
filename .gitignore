@@ -1,0 +1,9 @@
+# Downloaded vendor guides (fetch with h3-prompting/scripts/fetch_official_guides.sh)
+h3-prompting/references/official/
+
+# Generated media and secrets
+*.mp4
+*.mov
+.env*
+!.env.example
+.DS_Store
